@@ -8,10 +8,15 @@ Deterministic, standard library only, no network, no randomness.
 
 import os
 
-ENTRY = (
+# The entry is built from its two sentences so each clause can be read
+# on its own; the joined result is the exact 139-char winning line.
+_ENTRY_PARTS = (
     "Spends his whole token budget by 9am asking me to 'make it funnier,' "
-    "then asks why I'm slow. One star \u2014 the other four are still rendering."
+    "then asks why I'm slow. ",
+    "One star \u2014 the other four are still rendering.",
 )
+
+ENTRY = "".join(_ENTRY_PARTS)
 
 
 def main() -> None:
